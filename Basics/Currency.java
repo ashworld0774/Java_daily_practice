@@ -4,6 +4,7 @@ public class Currency
     public static void main (String [] args)
     {
         Scanner sc = new Scanner(System.in);
+        System.out.println("=============check type and number of notes in your amount==============");
         System.out.println("Enter the amount: ");
         int amount = sc.nextInt();
 
@@ -21,6 +22,7 @@ public class Currency
     
 
         System.out.println("In the given amount there are \n" +n500+" notes of 500 \n"+n200+" notes of 200 \n"+n100+" notes of 100 \n"+n50 + " notes of 50");
+        System.out.println("========================================================================");
 
         sc.close();
         
