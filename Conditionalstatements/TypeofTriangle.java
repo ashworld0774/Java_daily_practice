@@ -22,7 +22,8 @@ public class TypeofTriangle{
         {
             System.out.println("This is a right angled triangle");
         }
-        else                                {
+        else                         
+        {
             System.out.println("This is a scalane triangle");
         }
         scan.close();
