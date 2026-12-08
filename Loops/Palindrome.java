@@ -1,3 +1,4 @@
+//check whether the given number is a palindrome or not.
 public class Palindrome {
     public static void main (String [] args)
     {
