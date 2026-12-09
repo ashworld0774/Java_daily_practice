@@ -2,12 +2,19 @@
 public class PrimeNumbers {
     public static void main(String [] args)
     {
-        int N = 300;
-
-        for (int i = 0; i <= N; i++)
+        int n = 250;
+        int count;
+        for (int i = 1; i <=n; i++)
         {
-            if (N / i == 0)
-                System.out.println(i);
+            count = 0;
+            for(int j = 1; j<=i; j++)
+            {
+                if(i%j == 0)
+                    count++;
+            }       
+        if (count == 2)
+            System.out.println(i);
         }
+        
     }
 }
