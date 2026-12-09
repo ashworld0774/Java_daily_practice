@@ -1,9 +1,9 @@
-//Count the number of Prime Numbers between 1 to N
+//Count the number of Prime Numbers between 1 to N and also do their sum
 public class PrimeCount {
     public static void main (String [] args)
     {
         int n = 100;
-        int count, total = 0;
+        int count, sum = 0;
 
         for (int i = 1; i <=n; i++)
         {
@@ -14,9 +14,9 @@ public class PrimeCount {
                     count++;
             }       
         if (count == 2)
-            total++;
+            sum = sum+i;
         }
-        System.out.println("total number of prime numbers in given range is: "+total);
+        System.out.println("Sum of all prime numbers in given range is: "+sum);
         
     }
 }
