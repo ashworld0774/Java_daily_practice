@@ -1,5 +1,7 @@
+//tell the ascii value for char
 import java.util.Scanner;
 public class KnowAscii {
+
     public static void main (String [] args)
     {
         Scanner sc = new Scanner (System.in);
