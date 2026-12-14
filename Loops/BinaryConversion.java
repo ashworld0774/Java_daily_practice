@@ -15,5 +15,7 @@ public class BinaryConversion {
             p = p*10;
         }
         System.out.println("Binary of the number is: "+bin);
+
+        scan.close();
     }   
 }
