@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Circle {
+public class CircleArea {
     public static void main (String [] args){
         Scanner sc = new Scanner (System.in);
         System.out.println("----------Area and Circumference of a circle ---------");
