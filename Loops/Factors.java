@@ -6,11 +6,12 @@ public class Factors {
         int count = 0;
 
         for (int i = 1; i<=n; i++)
-        {                                       //MISSED TO  pprINAW  QUARIIIION FRY AVAIN
-            if (n%i == 0)
+        {                                       
+            if (n%i == 0){
                 System.out.print(i+" ");
                 count++;
+            }
         }
-        System.out.println("count :" +count);
+        System.out.println("\ncount : " +count + " factors.");
     }
 }
