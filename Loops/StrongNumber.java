@@ -1,3 +1,4 @@
+//check whether the number is strong number : ex. 145 = 1!+4!+5! = 145
 public class StrongNumber {
     public static void main (String [] args){
         int num = 40585;
