@@ -1,3 +1,4 @@
+//check whether the number is harshad number means a number which is divisible by the sum of its digits
 public class HarshadNumber {
     public static void main (String [] args){
         int num = 19;
