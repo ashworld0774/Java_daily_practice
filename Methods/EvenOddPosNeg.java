@@ -8,8 +8,19 @@ public class EvenOddPosNeg {
             System.out.println("Neither even nor odd");
     }
 
+    private void getPositiveNegative(int a){
+        if(a>0)
+            System.out.println("Positive Number");
+        else if(a<0)
+            System.out.println("Negative Number");
+        else
+        System.out.println("Zero");
+    }
+
     public static void main (String [] args){
         EvenOddPosNeg ep = new EvenOddPosNeg();
         ep.getEvenOdd(7);
+
+        ep.getPositiveNegative(-5);
     }
 }
