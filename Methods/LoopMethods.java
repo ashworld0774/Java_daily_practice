@@ -33,6 +33,17 @@ public class LoopMethods {
             return fact;
         }
 
+        //count digits 
+        static int countDigits(int num){
+            int count = 0;
+
+            while(num != 0){
+                count++;
+                num = num/10;
+            }
+            return count;
+        }
+
     public static void main(String [] args){
         int n = 5;
         int num = 123;
@@ -40,5 +51,6 @@ public class LoopMethods {
         printTable(5);
         System.out.println("Sum: " + sumOfNumbers(n));
         System.out.println("Factorial: "+factorial(n));
+        System.out.println("Total number of digits are: "+countDigits(num));
     }
 }
