@@ -66,13 +66,40 @@ public class LoopMethods {
         
 
         //armstrongNumber
+        static void isArmstrong(int num){
+            int temp = num;
+            int a = temp%10;
+            temp = temp/10;
+
+            int b = temp%10;
+            temp = temp/10;
+
+            int c = temp%10;
+            temp = temp/10;
+
+            if(a*a*a + b*b*b + c*c*c == num)
+                System.out.println("Yes it is an armstrong number");
+            else
+                System.out.println("No it is not an armstrong number");
+        }
 
         //perfectnumber
+        static void isPerfectNumber(int n){
+            int sum = 0;
+            for(int i = 1; i<n; i++){
+                if(n%i==0)
+                    sum += i;
+            }
+            if(sum == n)
+                System.out.println("Yes it is a perfect number");
+            else
+                System.out.println("No, it is not a perfect number");
+        }
         
 
     public static void main(String [] args){
-        int n = 5;
-        int num = 121;
+        int n = 6;
+        int num = 153;
         printNumbers(n);
         printTable(5);
         System.out.println("Sum: " + sumOfNumbers(n));
@@ -80,5 +107,7 @@ public class LoopMethods {
         System.out.println("Total number of digits are: "+countDigits(num));
         System.out.println("The reverse of number is: "+reverse(num));
         IsPalindrome(num);
+        isArmstrong(num);
+        isPerfectNumber(n);
     }
 }
