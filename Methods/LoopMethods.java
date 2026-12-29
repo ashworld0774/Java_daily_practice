@@ -44,13 +44,29 @@ public class LoopMethods {
             return count;
         }
 
+        //reverse a number
+        static int reverse(int num){
+            int rev = 0;
+            while (num>0){
+                int rem = num%10;
+                rev = rem + rev*10;
+                num = num/10;
+            }
+
+            return rev;
+        }
+
+        
+
     public static void main(String [] args){
         int n = 5;
-        int num = 123;
+        int num = 121;
         printNumbers(n);
         printTable(5);
         System.out.println("Sum: " + sumOfNumbers(n));
         System.out.println("Factorial: "+factorial(n));
         System.out.println("Total number of digits are: "+countDigits(num));
+        System.out.println("The reverse of number is: "+reverse(num));
+        
     }
 }
