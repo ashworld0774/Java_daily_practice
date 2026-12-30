@@ -20,9 +20,21 @@ public class MultiLoopsMethods {
         System.out.println(sum);
     }
 
+    private void getProductofDigits(int num){
+        System.out.print("Product of digits in "+num+" is: "); 
+        int pro = 1;
+        while(num>0){
+            int rem = num%10;
+            pro *= rem;
+            num = num/10;
+        }
+        System.out.println(pro);
+    }
+
     public static void main (String [] args){
         MultiLoopsMethods ml = new MultiLoopsMethods();
         ml.getFactors(21);
         ml.getSumofDigits(5676);
+        ml.getProductofDigits(5626);
     }
 }
