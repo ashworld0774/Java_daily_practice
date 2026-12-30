@@ -9,8 +9,20 @@ public class MultiLoopsMethods {
         System.out.println();
     }
 
+    private void getSumofDigits(int num){
+        System.out.print("Sum of digits in "+num+" is: "); 
+        int sum = 0;
+        while(num>0){
+            int rem = num%10;
+            sum += rem;
+            num = num/10;
+        }
+        System.out.println(sum);
+    }
+
     public static void main (String [] args){
         MultiLoopsMethods ml = new MultiLoopsMethods();
         ml.getFactors(21);
+        ml.getSumofDigits(5676);
     }
 }
