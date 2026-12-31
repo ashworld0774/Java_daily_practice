@@ -1,3 +1,5 @@
+//Create a Smart billing System and generate bill.
+
 import java.util.Scanner;
 public class SmartBillingSystem {
 
