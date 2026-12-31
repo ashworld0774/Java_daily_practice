@@ -43,6 +43,57 @@ public class SmartBillingSystem {
         return gst;
     }
 
+    //generating bill
+
+private static void generateBill(
+        String[] pNames,
+        double[] prices,
+        int[] qty,
+        int n,
+        double subtotal,
+        double discount,
+        double discountedTotal,
+        double gst,
+        double finalAmount) {
+
+    System.out.println("\n======================================================");
+    System.out.println("                    FINAL INVOICE");
+    System.out.println("======================================================");
+
+    System.out.printf("%-15s %12s %8s %14s%n",
+            "Product", "Price", "Qty", "Total");
+
+    System.out.println("------------------------------------------------------");
+
+    // Display individual product details
+    for (int i = 0; i < n; i++) {
+
+        double productTotal = prices[i] * qty[i];
+
+        System.out.printf("%-15s %12.2f %8d %14.2f%n",
+                pNames[i], prices[i], qty[i], productTotal);
+    }
+
+    System.out.println("------------------------------------------------------");
+
+    System.out.printf("%-30s Rs. %12.2f%n", "Subtotal:", subtotal);
+
+    System.out.printf("%-30s Rs. %12.2f%n", "Discount:", discount);
+
+    System.out.printf("%-30s Rs. %12.2f%n", "After Discount:", discountedTotal);
+
+    System.out.printf("%-30s Rs. %12.2f%n", "GST (18%):", gst);
+
+    System.out.println("------------------------------------------------------");
+
+    System.out.printf("%-30s Rs. %12.2f%n", "FINAL AMOUNT:", finalAmount);
+
+    System.out.println("======================================================");
+    System.out.println("             THANK YOU FOR SHOPPING!");
+    System.out.println("======================================================");
+}
+
+
     public static void main (String [] args){
         Scanner sc = new Scanner(System.in);
 
@@ -87,23 +138,8 @@ public class SmartBillingSystem {
     double gst = calculateGST(discountTotal);
     double finalAmount = discountTotal+gst;
 
-        System.out.println("\n==================================================");
-        System.out.println("                    BILL SUMMARY");
-        System.out.println("==================================================");
-
-        System.out.printf("Subtotal:              Rs. %.2f%n", subtotal);
-
-        System.out.printf("Discount:              Rs. %.2f%n", discount);
-
-        System.out.printf("Amount After Discount: Rs. %.2f%n", discountTotal);
-        
-        System.out.printf("GST (18%%):             Rs. %.2f%n", gst);
-
-        System.out.println("------------------------------------------------------");
-
-        System.out.printf("FINAL AMOUNT:          Rs. %.2f%n", finalAmount);
-
-        System.out.println("======================================================");
+    //Generating final bill
+    generateBill(pNames, prices, qty, products,subtotal, discount, discountTotal, gst, finalAmount);
 
         sc.close();
     }
