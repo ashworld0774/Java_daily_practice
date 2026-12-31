@@ -1,6 +1,7 @@
 import java.util.Scanner;
 public class SmartBillingSystem {
 
+    //this is for calculating total price
     private static double calculateTotal(double[] prices, int[] qty, int products){
         double total = 0;
         for(int i=0; i < products; i++){
@@ -9,6 +10,28 @@ public class SmartBillingSystem {
         return total;
     }
     
+    //this is for applying discounts
+    private static double applyDiscount(double subtotal) {
+
+    double discountRate;
+
+    if (subtotal >= 10000) {
+        discountRate = 15;
+    }
+    else if (subtotal >= 5000) {
+        discountRate = 10;
+    }
+    else if (subtotal >= 1000) {
+        discountRate = 5;
+    }
+    else {
+        discountRate = 0;
+    }
+
+    double discount = (subtotal * discountRate) / 100;
+
+    return discount;
+}
 
     public static void main (String [] args){
         Scanner sc = new Scanner(System.in);
@@ -46,11 +69,21 @@ public class SmartBillingSystem {
     //calculate total
     double subtotal = calculateTotal(prices, qty, products);
 
+    //apply discount
+    double discount = applyDiscount(subtotal);
+    double discountTotal = subtotal - discount;
+
         System.out.println("\n==================================================");
         System.out.println("                    BILL SUMMARY");
         System.out.println("==================================================");
 
-        System.out.println("Subtotal: Rs. " + subtotal);
+        System.out.printf("Subtotal:              Rs. %.2f%n", subtotal);
+
+        System.out.printf("Discount:              Rs. %.2f%n", discount);
+
+        System.out.printf("Amount After Discount: Rs. %.2f%n", discountTotal);
+
+        System.out.println("======================================================");
 
         sc.close();
     }
