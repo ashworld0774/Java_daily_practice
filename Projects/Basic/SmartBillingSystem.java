@@ -33,6 +33,16 @@ public class SmartBillingSystem {
     return discount;
 }
 
+    //calculate GST
+    private static double calculateGST(double discountedTotal) {
+
+        double gstRate = 18;
+
+        double gst = (discountedTotal * gstRate) / 100;
+
+        return gst;
+    }
+
     public static void main (String [] args){
         Scanner sc = new Scanner(System.in);
 
@@ -73,6 +83,10 @@ public class SmartBillingSystem {
     double discount = applyDiscount(subtotal);
     double discountTotal = subtotal - discount;
 
+    //GST calculation
+    double gst = calculateGST(discountTotal);
+    double finalAmount = discountTotal+gst;
+
         System.out.println("\n==================================================");
         System.out.println("                    BILL SUMMARY");
         System.out.println("==================================================");
@@ -82,6 +96,12 @@ public class SmartBillingSystem {
         System.out.printf("Discount:              Rs. %.2f%n", discount);
 
         System.out.printf("Amount After Discount: Rs. %.2f%n", discountTotal);
+        
+        System.out.printf("GST (18%%):             Rs. %.2f%n", gst);
+
+        System.out.println("------------------------------------------------------");
+
+        System.out.printf("FINAL AMOUNT:          Rs. %.2f%n", finalAmount);
 
         System.out.println("======================================================");
 
